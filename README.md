@@ -119,6 +119,8 @@ Scores are integers on a **0–10 scale**. Questions are prefixed by dimension: 
 
 The human survey CSV (ground truth) is expected separately and must include demographic columns: `state`, `age`, `gender`, `hisp`, `race`, `educ`, `regvote`, `partyid`, `employme`, plus question columns matching the same prefixes.
 
+> **Note:** The `Output/` directory is not tracked in this repository due to file size constraints (individual JSONL files are 1–3 GB). Data will be made available via a public data repository prior to publication.
+
 ---
 
 ## Installation

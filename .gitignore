@@ -32,3 +32,6 @@ env/
 # Logs and temp files
 *.log
 *.tmp
+
+# Large model output data (JSONL files are 1-3 GB each)
+Output/
